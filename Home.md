@@ -1,4 +1,4 @@
-* Welcome to the otus_prof_homework_01 [1](Home)!
+* Welcome to the otus_prof_homework_01 [1](Q)!
 
 
 ``cpp
